@@ -1,13 +1,12 @@
 <div align="center">
   <h1>👋 Hola, soy Gabriel Tumbaco Santana</h1>
-  <h3>💻 Software Development Intern | Backend · Cloud · Data</h3>
+  <h3>💻 Software Development | Backend · Frontend · Cloud</h3>
 
   <p>
     Estudiante de Ingeniería en Computación en <b>ESPOL</b> y Software Development Intern en <b>Jelou AI</b>.
     <br>
     Trabajo en desarrollo de software, automatización cloud e integración de sistemas empresariales.
     <br>
-    Me interesa crecer hacia <b>Data Engineering</b> y <b>analítica</b>.
   </p>
 
   <p>
