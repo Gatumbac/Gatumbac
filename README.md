@@ -1,11 +1,13 @@
 <div align="center">
-  <h1>👋 Hola, soy Gabriel Tumbaco</h1>
-  <h3>🚀 Ingeniero en Computación en formación | ESPOL 🇪🇨</h3>
+  <h1>👋 Hola, soy Gabriel Tumbaco Santana</h1>
+  <h3>💻 Software Development Intern | Backend · Cloud · Data</h3>
 
   <p>
-    Me apasiona la tecnología y la construcción de soluciones que simplifiquen la vida de las personas.
+    Estudiante de Ingeniería en Computación en <b>ESPOL</b> y Software Development Intern en <b>Jelou AI</b>.
     <br>
-    Actualmente enfocado en <b>Desarrollo Web Moderno</b>, <b>Ciencia de Datos</b> e <b>IA</b>.
+    Trabajo en desarrollo de software, automatización cloud e integración de sistemas empresariales.
+    <br>
+    Me interesa crecer hacia <b>Data Engineering</b> y <b>analítica</b>.
   </p>
 
   <p>
@@ -20,34 +22,42 @@
 
 ---
 
-### 🛠️ Tech Stack & Herramientas
+### 🛠️ Tecnologías y herramientas
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
   <br>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <br>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white" alt="Serverless Framework" />
 </div>
 
 ---
 
-### 📂 Proyectos Destacados
+### 🎯 Enfoque profesional
 
-| Proyecto | Descripción | Stack Principal |
-| :--- | :--- | :--- |
-| **[DevWebCamp](https://github.com/Gatumbac/DevWebCamp)** | Plataforma completa para gestión de conferencias y workshops para devs. | `PHP` `MySQL` `JS` `SASS` |
-| **[UpTask](https://github.com/Gatumbac/UpTask)** | Gestor de tareas interactivo para proyectos personales y profesionales. | `PHP` `MySQL` `JS` `MVC` |
-| **[FlightControl](https://github.com/Gatumbac/FlightControl)** | Simulador de escritorio para gestión de red de vuelos en aeropuerto. | `Java` `JavaFX` `JGraphX` |
-| **[AppSalon](https://github.com/Gatumbac/AppSalon)** | Sistema de gestión de citas y servicios para un salón de belleza. | `PHP` `MySQL` `SASS` |
-| **[BienesRaices](https://github.com/Gatumbac/BienesRaicesMVC)** | Portal web para venta de propiedades con blog integrado. | `PHP` `MySQL` `MVC` |
-| **[FestivalMusica](https://github.com/Gatumbac/FestivalMusica)** | Landing page interactiva e informativa para un festival de música. | `HTML` `SASS` `JS` |
+- Desarrollo backend y diseño de APIs para sistemas productivos.
+- Automatización de bases de datos e integración entre plataformas empresariales.
+- Arquitectura cloud, serverless, observabilidad y DevOps.
+- Seguridad, identidad cloud, procesamiento de datos y analítica.
+
+### 🎓 Formación
+
+Ingeniería en Computación en ESPOL (2023 — actualidad) · Español nativo · Inglés intermedio (B1–B2)
 
 ---
 
