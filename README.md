@@ -1,9 +1,9 @@
 <div align="center">
-  <h1>👋 Hola, soy Gabriel Tumbaco Santana</h1>
-  <h3>💻 Software Development | Backend · Frontend · Cloud</h3>
+  <h1>👋 Hola, soy Gabriel Tumbaco</h1>
+  <h3>💻 Full Stack Developer</h3>
 
   <p>
-    Estudiante de Ingeniería en Computación en <b>ESPOL</b> y Software Development Intern en <b>Jelou AI</b>.
+    Estudiante de Ingeniería en Computación en <b>ESPOL</b> y Software Developer</b>.
     <br>
     Trabajo en desarrollo de software, automatización cloud e integración de sistemas empresariales.
     <br>
