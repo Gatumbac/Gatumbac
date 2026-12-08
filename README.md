@@ -65,9 +65,9 @@ Ingeniería en Computación en ESPOL (2023 — actualidad) · Español nativo ·
 <p align="center">
 <a href="https://github.com/Gatumbac">
   <img height="180em"
-  src="https://github-readme-stats.vercel.app/api?username=Gatumbac&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  src="https://github-stats-extended.vercel.app/api?username=Gatumbac&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="180em"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gatumbac&layout=compact&langs_count=8&theme=algolia"/>
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gatumbac&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
 <!--
