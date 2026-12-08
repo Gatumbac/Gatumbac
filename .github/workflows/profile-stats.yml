@@ -1,0 +1,79 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      STATS_OPTIONS: username=Gatumbac&show_icons=true&theme=algolia&include_all_commits=true
+      LANGUAGE_OPTIONS: username=Gatumbac&layout=compact&langs_count=8&theme=algolia
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Prepare temporary card directory
+        run: |
+          mkdir -p "$RUNNER_TEMP/profile-stats"
+          echo "CARD_DIR=$RUNNER_TEMP/profile-stats" >> "$GITHUB_ENV"
+
+      - name: Download cards from GitHub Stats Extended
+        id: download
+        continue-on-error: true
+        run: |
+          curl --fail --silent --show-error --connect-timeout 10 --max-time 30 \
+            --output "$CARD_DIR/stats.svg" \
+            "https://github-stats-extended.vercel.app/api?$STATS_OPTIONS"
+          curl --fail --silent --show-error --connect-timeout 10 --max-time 30 \
+            --output "$CARD_DIR/top-langs.svg" \
+            "https://github-stats-extended.vercel.app/api/top-langs/?$LANGUAGE_OPTIONS"
+          python3 .github/scripts/validate-profile-stats.py "$CARD_DIR"
+
+      - name: Generate stats card as a fallback
+        if: steps.download.outcome == 'failure'
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: ${{ env.STATS_OPTIONS }}
+          path: ${{ env.CARD_DIR }}/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate languages card as a fallback
+        if: steps.download.outcome == 'failure'
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: ${{ env.LANGUAGE_OPTIONS }}
+          path: ${{ env.CARD_DIR }}/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Publish the validated pair
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          python3 .github/scripts/validate-profile-stats.py "$CARD_DIR"
+          mkdir -p profile
+          cp "$CARD_DIR/stats.svg" "$CARD_DIR/top-langs.svg" profile/
+          git add -- profile/stats.svg profile/top-langs.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh stats cards"
+          git push origin HEAD:refs/heads/main
