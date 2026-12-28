@@ -4,9 +4,7 @@ I'm a Computer Science student at ESPOL, based in Guayaquil, Ecuador.
 
 I enjoy building software and understanding how things work under the hood. I'm especially interested in backend development, infrastructure, and developer tools.
 
-My Linux setup is always one small tweak away from being perfect.
-
-[LinkedIn](https://www.linkedin.com/in/gabriel-tumbaco-santana/) · [Email](mailto:gatumbac@espol.edu.ec)
+I run Fedora, by the way.
 
 ### Tools & Technologies
 
