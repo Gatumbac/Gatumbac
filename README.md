@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>👋 Hola, soy Gabriel Tumbaco</h1>
+  <h1>👋 Hi, I'm Gabriel Tumbaco</h1>
   <h3>💻 Full Stack Developer</h3>
 
   <p>
-    Estudiante de Ingeniería en Computación en <b>ESPOL</b> y Software Developer</b>.
+    I'm a software developer and a Computer Science student at <b>ESPOL</b>.
     <br>
-    Trabajo en desarrollo de software, automatización cloud e integración de sistemas empresariales.
+    I build software, automate tasks in the cloud, and connect business systems.
     <br>
   </p>
 
@@ -21,7 +21,7 @@
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+### 🛠️ Technologies and Tools
 
 <div align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -47,16 +47,16 @@
 
 ---
 
-### 🎯 Enfoque profesional
+### 🎯 What I Work On
 
-- Desarrollo backend y diseño de APIs para sistemas productivos.
-- Automatización de bases de datos e integración entre plataformas empresariales.
-- Arquitectura cloud, serverless, observabilidad y DevOps.
-- Seguridad, identidad cloud, procesamiento de datos y analítica.
+- Building backend services and designing APIs for production systems.
+- Automating database tasks and connecting business platforms.
+- Designing cloud and serverless systems, monitoring them, and working with DevOps tools.
+- Managing cloud identities and security, processing data, and analyzing it.
 
-### 🎓 Formación
+### 🎓 Education and Languages
 
-Ingeniería en Computación en ESPOL (2023 — actualidad) · Español nativo · Inglés intermedio (B1–B2)
+Computer Science at ESPOL (2023–present) · Spanish (native) · English (intermediate, B1–B2)
 
 ---
 
@@ -64,8 +64,8 @@ Ingeniería en Computación en ESPOL (2023 — actualidad) · Español nativo ·
 
 <p align="center">
 <a href="https://github.com/Gatumbac">
-  <img height="180em" src="./profile/stats.svg" alt="Estadísticas de GitHub" />
-  <img height="180em" src="./profile/top-langs.svg" alt="Lenguajes más usados en GitHub" />
+  <img height="180em" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="180em" src="./profile/top-langs.svg" alt="Most used languages on GitHub" />
 </a>
 </p>
 <!--
@@ -77,5 +77,5 @@ Ingeniería en Computación en ESPOL (2023 — actualidad) · Español nativo ·
 ---
 
 <div align="center">
-  <small>⭐️ Gracias por visitar mi perfil. ¡Siéntete libre de conectar!</small>
+  <small>⭐️ Thanks for visiting my profile. Feel free to connect!</small>
 </div>
