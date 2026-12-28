@@ -4,7 +4,7 @@ I'm a Computer Science student at ESPOL, based in Guayaquil, Ecuador.
 
 I enjoy building software and understanding how things work under the hood. I'm especially interested in backend development, infrastructure, and developer tools.
 
-I run Fedora, by the way.
+I feel most at home in a terminal.
 
 ### Tools & Technologies
 
