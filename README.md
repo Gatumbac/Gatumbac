@@ -1,27 +1,14 @@
-<div align="center">
-  <h1>👋 Hi, I'm Gabriel Tumbaco</h1>
-  <h3>💻 Full Stack Developer</h3>
+## Hey, I'm Gabriel 👋
 
-  <p>
-    I'm a software developer and a Computer Science student at <b>ESPOL</b>.
-    <br>
-    I build software, automate tasks in the cloud, and connect business systems.
-    <br>
-  </p>
+I'm a Computer Science student at ESPOL, based in Guayaquil, Ecuador.
 
-  <p>
-    <a href="mailto:gatumbac@espol.edu.ec">
-      <img src="https://img.shields.io/badge/Email-gatumbac%40espol.edu.ec-red?style=flat-square&logo=gmail" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/gabriel-tumbaco-santana/">
-      <img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Tumbaco-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
-    </a>
-  </p>
-</div>
+I enjoy building software and understanding how things work under the hood. I'm especially interested in backend development, infrastructure, and developer tools.
 
----
+My Linux setup is always one small tweak away from being perfect.
 
-### 🛠️ Technologies and Tools
+[LinkedIn](https://www.linkedin.com/in/gabriel-tumbaco-santana/) · [Email](mailto:gatumbac@espol.edu.ec)
+
+### Tools & Technologies
 
 <div align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -45,22 +32,7 @@
   <img src="https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white" alt="Serverless Framework" />
 </div>
 
----
-
-### 🎯 What I Work On
-
-- Building backend services and designing APIs for production systems.
-- Automating database tasks and connecting business platforms.
-- Designing cloud and serverless systems, monitoring them, and working with DevOps tools.
-- Managing cloud identities and security, processing data, and analyzing it.
-
-### 🎓 Education and Languages
-
-Computer Science at ESPOL (2023–present) · Spanish (native) · English (intermediate, B1–B2)
-
----
-
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
 <a href="https://github.com/Gatumbac">
@@ -73,9 +45,3 @@ Computer Science at ESPOL (2023–present) · Spanish (native) · English (inter
   <img src="https://streak-stats.demolab.com?user=Gatumbac&theme=algolia"/>
 </p>
 -->
-
----
-
-<div align="center">
-  <small>⭐️ Thanks for visiting my profile. Feel free to connect!</small>
-</div>
